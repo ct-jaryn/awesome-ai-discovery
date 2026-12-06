@@ -35,6 +35,7 @@ Browsable, categorized indexes of AI tools.
 - [Artificial Intelligence Directory](https://artificialintelligencedirectory.site) - Structured artificial intelligence product directory organized by use case.
 - [Get AI Tools](https://getaitools.site) - AI tool recommendations and practical buying guides to help you choose the right tool.
 - [TopAI.tools](https://topai.tools) - Search-first AI tool discovery engine.
+- [RadarMakers](https://radarmakers.com/categories/ai-tools) - Free launch directory for indie makers with an AI tools category, where each product is reviewed by hand and gets a public listing page.
 
 ## AI Product Databases & Indexes
 
