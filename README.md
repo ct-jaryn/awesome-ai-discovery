@@ -1,4 +1,4 @@
-# Awesome AI Discovery [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome AI Discovery [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > A curated list of AI tool directories, product databases, launch trackers, benchmarks, and learning resources — the places to go when you want to find, compare, and learn about AI tools.
 
@@ -10,7 +10,7 @@ Awesome AI Discovery is a curated list of the layer around AI tools: directories
 
 - **Format:** a single `README.md`; each entry is a name link, a hyphen, then one factual sentence ending with a period (see `CONTRIBUTING.md`)
 - **Link checks:** lychee in GitHub Actions (`.github/workflows/linkcheck.yml`), started by hand
-- **License:** CC0 1.0 Universal (`LICENSE`)
+- **License:** [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`)
 - **Languages:** English
 
 ## Contents
@@ -147,4 +147,4 @@ Contributions welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a 
 
 ## License
 
-[CC0 1.0 Universal](LICENSE) — public domain dedication.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`) — MIT-style permissive terms for everyone except Anthropic, PBC and its affiliates/models.
