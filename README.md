@@ -46,6 +46,7 @@ Structured, data-oriented views of the AI product landscape.
 - [Product Hunt AI](https://www.producthunt.com/topics/artificial-intelligence) - Community-voted AI product launches.
 - [Crunchbase AI Companies](https://www.crunchbase.com/hub/artificial-intelligence-companies) - Funding and company data for the AI industry.
 - [AI Incident Database](https://incidentdatabase.ai) - Indexed record of AI system failures and harms, useful for due diligence.
+- [Shuka Planet](https://shukaplanet.com) - Database of public AI subscription prices (ChatGPT Plus, Claude, Gemini, Grok, Cursor) with warranty terms, timestamps and a free JSON API.
 
 ## Launch & Trend Trackers
 
